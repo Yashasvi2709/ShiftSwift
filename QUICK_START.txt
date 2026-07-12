@@ -1,0 +1,85 @@
+# 🚀 QUICK START - Push to GitHub
+
+## Your GitHub Profile
+```
+https://github.com/Yashasvi2709
+```
+
+---
+
+## 3 Quick Steps:
+
+### STEP 1️⃣ - Create Personal Access Token
+```
+1. Go to: https://github.com/settings/tokens/new
+2. Name: ShiftSwift
+3. Select: ☑ repo
+4. Click: Generate token
+5. Copy the token (copy only once!)
+```
+
+### STEP 2️⃣ - Create Empty Repository
+```
+1. Go to: https://github.com/new
+2. Name: ShiftSwift
+3. Leave empty (no README)
+4. Click: Create repository
+```
+
+### STEP 3️⃣ - Run This File
+```
+Location: C:\Users\shrey\Downloads\Shiftswift
+File: push-to-github-https.bat
+Action: Double-click it!
+```
+
+**When it asks for password, paste your token!**
+
+---
+
+## What Happens:
+✅ Your project uploads to GitHub
+✅ All files go to https://github.com/Yashasvi2709/ShiftSwift
+✅ You can see it online and share it!
+
+---
+
+## If You Want to Do It Manually:
+
+Open Command Prompt and type:
+```bash
+cd C:\Users\shrey\Downloads\Shiftswift
+
+git init
+
+git add .
+
+git commit -m "ShiftSwift Project"
+
+git branch -M main
+
+git remote add origin https://github.com/Yashasvi2709/ShiftSwift.git
+
+git push -u origin main
+```
+
+Enter credentials:
+- Username: `Yashasvi2709`
+- Password: Your token
+
+---
+
+## Files Available:
+- `push-to-github-https.bat` → Windows Batch Script (Recommended)
+- `push-to-github-https.ps1` → PowerShell Script
+- `GITHUB_PUSH_GUIDE.md` → Full Detailed Guide
+
+---
+
+## Need Help?
+1. Make sure Git is installed: https://git-scm.com/download/win
+2. Create the token and repository first
+3. Run the script or manual commands
+
+Done! 🎉
+

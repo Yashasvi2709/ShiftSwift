@@ -307,16 +307,6 @@ This project is licensed under the **MIT License**.
 
 ---
 
-# 👨‍💻 Author
 
-**Manikandan P**
 
-* B.Tech – Artificial Intelligence & Data Science
-* Java Full Stack Developer
-* AI & Data Science Enthusiast
 
----
-
-## ⭐ Support
-
-If you found this project helpful, consider giving it a **⭐ Star** on GitHub. It helps others discover the project and motivates future improvements.
